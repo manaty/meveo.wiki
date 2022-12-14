@@ -1,5 +1,3 @@
-# Install docker on WSL without docker desktop
-
 ## Introduction
 
 Reference doc : [Install Docker in WSL 2 without Docker Desktop &mdash; Nick Janetakis](https://nickjanetakis.com/blog/install-docker-in-wsl-2-without-docker-desktop)
